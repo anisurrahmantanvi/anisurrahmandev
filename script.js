@@ -8,7 +8,7 @@ function applyTheme(theme) {
   root.setAttribute("data-theme", theme);
   toggle.innerHTML = theme === "dark" ? SUN : MOON;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", theme === "dark" ? "#0e0f12" : "#fafaf9");
+  if (meta) meta.setAttribute("content", theme === "dark" ? "#14130f" : "#f8f1e6");
 }
 let saved = null;
 try { saved = localStorage.getItem("theme"); } catch (e) {}
@@ -57,4 +57,5 @@ document.getElementById("contactForm").addEventListener("submit", (e) => {
 });
 
 // ---------- Footer year ----------
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
