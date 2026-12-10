@@ -148,6 +148,10 @@ form .btn { justify-content: center; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 22px; }
 .links a { color: var(--accent); font-weight: 500; border-bottom: 1px solid transparent; }
 .links a:hover { border-color: var(--accent); }
+.socials { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); }
+.socials-label { font-size: .85rem; color: var(--muted); margin-right: 6px; }
+.socials a { display: inline-flex; align-items: center; gap: 6px; font-size: .92rem; font-weight: 500; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); transition: border-color .2s, transform .2s, color .2s; }
+.socials a:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 
 footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; max-width: 1040px; margin: 80px auto 0; padding: 24px 6vw 34px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
 footer a:hover { color: var(--accent); }
