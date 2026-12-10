@@ -150,8 +150,10 @@ form .btn { justify-content: center; }
 .links a:hover { border-color: var(--accent); }
 .socials { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); }
 .socials-label { font-size: .85rem; color: var(--muted); margin-right: 6px; }
-.socials a { display: inline-flex; align-items: center; gap: 6px; font-size: .92rem; font-weight: 500; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); transition: border-color .2s, transform .2s, color .2s; }
-.socials a:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.socials a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--text); transition: border-color .2s, transform .2s, color .2s, background .2s; }
+.socials a svg { width: 20px; height: 20px; }
+.socials a:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-3px); }
+@media (max-width: 480px) { .socials-label { flex-basis: 100%; margin: 0 0 2px; } }
 
 footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; max-width: 1040px; margin: 80px auto 0; padding: 24px 6vw 34px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
 footer a:hover { color: var(--accent); }
