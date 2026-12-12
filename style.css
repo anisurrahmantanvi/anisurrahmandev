@@ -195,11 +195,11 @@ textarea { resize: vertical; min-height: 120px; }
 /* ---------- Responsive ---------- */
 @media (min-width: 901px) { .hero h1 { white-space: nowrap; } }
 /* Feature video under the featured project */
-.promo { margin-top: 22px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: clamp(18px, 4vw, 44px); padding: clamp(18px, 3vw, 30px); border-radius: 18px; background: var(--card); border: 1px solid var(--line); }
-.promo h3 { font-family: var(--serif); font-size: clamp(1.6rem, 3.4vw, 2.4rem); font-weight: 400; margin: 8px 0 10px; }
+.promo { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 1fr) 360px; align-items: center; gap: clamp(18px, 4vw, 44px); padding: clamp(18px, 3vw, 30px); border-radius: 18px; background: var(--card); border: 1px solid var(--line); }
+.promo h3 { font-family: var(--serif); font-size: clamp(1.6rem, 3.4vw, 2.4rem); font-weight: 400; line-height: 1.15; margin: 8px 0 10px; }
 .promo-desc { color: var(--muted); max-width: 46ch; }
-.promo-video { width: min(360px, 100%); aspect-ratio: 1 / 1; border-radius: 16px; background: #111; display: block; }
-@media (max-width: 700px) { .promo { grid-template-columns: 1fr; } .promo-video { width: 100%; } }
+.promo-video { width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; background: #111; display: block; }
+@media (max-width: 760px) { .promo { grid-template-columns: minmax(0, 1fr); } }
 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; min-height: 0; padding-top: 36px; }
