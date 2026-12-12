@@ -28,7 +28,7 @@ const io = new IntersectionObserver((entries) => {
     }
   });
 }, { threshold: 0.15, rootMargin: "0px 0px -6% 0px" });
-document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+document.querySelectorAll(".reveal, .side-l, .side-r").forEach((el) => io.observe(el));
 
 // ---------- Scroll progress ----------
 const progress = document.getElementById("progress");
@@ -59,3 +59,33 @@ document.getElementById("contactForm").addEventListener("submit", (e) => {
 // ---------- Footer year ----------
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// ---------- Feature video: plays by itself (muted) while it is on screen, pauses when it is not ----------
+const promoVideo = document.getElementById("promoVideo");
+if (promoVideo && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { const p = promoVideo.play(); if (p && p.catch) p.catch(() => {}); }
+      else promoVideo.pause();
+    });
+  }, { threshold: 0.4 }).observe(promoVideo);
+}
+
+// ---------- Logo / name: go to the top of the home page and refresh it ----------
+const brandLink = document.getElementById("brandLink");
+if (brandLink) {
+  brandLink.addEventListener("click", (e) => {
+    e.preventDefault();
+    try { sessionStorage.setItem("goTop", "1"); } catch (err) {}
+    history.replaceState(null, "", location.pathname + location.search);
+    location.reload();
+  });
+}
+try {
+  if (sessionStorage.getItem("goTop")) {
+    sessionStorage.removeItem("goTop");
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    window.scrollTo(0, 0);
+    window.addEventListener("load", () => window.scrollTo(0, 0));
+  }
+} catch (err) {}
