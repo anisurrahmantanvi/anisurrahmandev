@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="SOFTYOLO TECHNOLOGIES logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  </defs>
+  <rect width="480" height="300" rx="32" fill="url(#bg)"/>
+  <path d="M240 38 L276 74 L240 110 L204 74 Z" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M244 52 L226 78 H240 L236 98 L254 70 H240 Z" fill="url(#g)"/>
+  <text x="240" y="178" text-anchor="middle" font-family="'Segoe UI',Tahoma,Verdana,sans-serif" font-size="46" font-weight="700" letter-spacing="2" fill="#fff">SOFT<tspan fill="#38bdf8">YOLO</tspan></text>
+  <text x="240" y="216" text-anchor="middle" font-family="'Segoe UI',Tahoma,Verdana,sans-serif" font-size="16" letter-spacing="7" fill="#94a3b8">TECHNOLOGIES</text>
+</svg>
