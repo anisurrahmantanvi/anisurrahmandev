@@ -183,6 +183,7 @@ textarea { resize: vertical; min-height: 120px; }
 
 /* ---------- Footer ---------- */
 .foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 56px; padding: 26px 0 36px; border-top: 1px solid var(--line); font-size: .85rem; }
+.foot-org { flex-basis: 100%; text-align: center; margin: 8px 0 0; }
 .foot .brand { font-weight: 400; }
 .foot .brand b { font-weight: 700; }
 .foot .brand i { font-style: normal; margin: 0 4px; }
